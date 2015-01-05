@@ -18,6 +18,12 @@ The class has to implement the following methods:
 
 See the section **Methods** for more details.
 
+Each authentication provider class has to be placed into **includes/userauth** and named **<classname>.php**.
+
+You have to use the namespace **userauth** for your class!
+
+After that define the classname in your **config.json** (config value **userAuth**).
+
 # Methods
 
 ## checkAuth
