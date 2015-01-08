@@ -1,8 +1,8 @@
 Team Planer allows to implement custom authentication providers which are used for logging into the application frontend.
 
-By default the authentication is disabled ("None" provider).
+By default the authentication is disabled ("DefaultAuthUser" provider).
 
-You can write your own authentication provider which can then be used to retrieve the permissions from LDAP or similar.
+You can write your own authentication provider which, for example, can then be used to retrieve the permissions from LDAP or similar.
 
 # Getting started
 
@@ -18,11 +18,11 @@ The class has to implement the following methods:
 
 See the section **Methods** for more details.
 
-Each authentication provider class has to be placed into **includes/userauth** and named **<classname>.php**.
+An authentication provider is an extension which has to be placed into the **extensions** folder.
 
-You have to use the namespace **userauth** for your class!
+See the [[Extensions wiki page|Extensions]] for more information about extensions.
 
-After that define the classname in your **config.json** (config value **userAuth**).
+After that define the class path in your **config.json** (config value **userAuth**).
 
 # Methods
 
